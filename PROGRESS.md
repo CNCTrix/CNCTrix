@@ -1,0 +1,24 @@
+# Progress — CNCTrix profile
+
+Published state: existing `main` before these agent files.
+
+## Tech stack
+
+- GitHub profile README (`README.md`) with one logo asset under `assets/`.
+- No build step, no application code, no package manager.
+
+## What works
+
+- Profile page renders the CNCTRIX logo and a short description.
+- It links to `yudx-klipper` and names the private `CNC-Pendant` project.
+- Safety note warns that configuration placeholders must be replaced and wiring verified.
+
+## Bugs / known gaps
+
+- The private project is named without a clickable URL; this is intentional if access is restricted but may confuse visitors.
+- Project descriptions are prose and can drift from the actual repositories.
+- This is a public profile, so no secrets or private coordinates should ever be added here.
+
+## Exact next step
+
+Review all project links and one-line descriptions against their repositories, then update `README.md` if any description no longer matches.
